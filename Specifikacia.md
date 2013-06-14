@@ -1,1 +1,24 @@
 # Špecifikácia
+
+- useri (ucastnici aj veduci):
+  - **opravnenia** - jednoduchy management
+  - vyriesit prihlasovanie cez vsetky domeny (@cookies)
+- seria management:
+  - papierove riesenia: automaticka tlac stitkov na obalky, zadani a pod; nahadzovanie opravenych rieseni...
+  - elektronicke riesenia: **submitovatko**(+testovanie), meskanie (bonus body), hromadne emaily
+  - **vysledkovka** - kazdy seminar ma ine pravidla - TODO spisat rozdiely!
+  - terminy: kalendar, doodle
+  - kaspar - mega DB 3000
+    - viacero OpenID/OAuth na account, automaticke aj manualne mergovanie ked je niekto trt
+  - zadania: kompilovat aj do HTML; velky uzasny publish button, co spravi novinku, aktuality a pod.
+    - TeX a HTML je zlo... pohadat sa so vsetkymi seminarmi, ze mozno chceme nieco ine ako TeX (markdown + pandoc?)
+- synchronizovane novinky (auto fb spam)
+- sustredka:
+  - elektronicke prihlasky
+  - archiv (reporty, fotky)
+  - auto tlacenie blbosti typu zoznam ucastnikov
+- dashboard (aj pre jednotlive seminare, aj taky daky zo vsetkeho, co clovek riesi, plus casom mega scoring na vhodne usortene linky na contesty)
+- wiki (knowledge base)
+- naboje
+- liahen
+- akademia, klub...
