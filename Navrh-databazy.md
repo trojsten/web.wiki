@@ -65,10 +65,13 @@
 
 ### Seminar (e.g. KMS, KSP, FKS, UFO, OI)
 * todo
+
 ### Action (e.g. sustredenie, splav, klub..)
 * todo
+
 ### Contest (e.g. 47. rocnik ksp)
 * todo
+
 ### Round (e.g. 1. kolo letnej casti)
 * todo
 
