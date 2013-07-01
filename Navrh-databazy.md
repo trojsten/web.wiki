@@ -5,14 +5,15 @@
 *     firstname
 *     surname
 *     gender
-*     birth date
+*     birth date 
 *     home_address_id
 *     corespondence_address_id
-*     email_id
+*     email
 
 ### School
-*     id
+*     id (mozno staci unique short-name)
 *     short_name
+*     full_name
 *     type (zakladna skola, stredna skola, vysoka skola, 8 rocne)
 *     address (correspondence + what goes with the institution)
 
