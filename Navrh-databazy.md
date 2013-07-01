@@ -1,11 +1,5 @@
 ### Ľudia a inštitúcie
 
-### Company
-* id
-* name
-* address_id
-* email_ids [] / ja(no) si myslim ze staci 1 email a nie id, rovno hodnota
-
 ### Person
 *     id
 *     firstname
@@ -14,11 +8,10 @@
 *     birth date
 *     home_address_id
 *     corespondence_address_id
-*     email_ids [] / ja(no) si myslim ze staci 1 email a nie id, rovno hodnota
+*     email_id
 
 ### School
 *     id
-*     company_id
 *     short_name
 *     type (zakladna skola, stredna skola, vysoka skola, 8 rocne)
 *     address (correspondence + what goes with the institution)
@@ -27,14 +20,14 @@
 * person_id
 * property_type_id - mozno staci name
 * value
-* Property_type (číslo účtu, rodné číslo, telefon, kraj, velkost tricka, nick, rodič?..)
+
+### Property_type (číslo účtu, rodné číslo, telefon, kraj, velkost tricka, nick, rodič?..)
 * id - mozno netreba
 * name
 * name_eng
 * unique
 * validity_regex
 
-       
 ### Person_settings
 * (pravdepodobne nejake veci so strankou..)
 
