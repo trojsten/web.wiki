@@ -1,4 +1,4 @@
-## Ľudia a inštitúcie
+### Ľudia a inštitúcie
 
 ### Company
 * id
@@ -63,26 +63,23 @@
 *     country
 
 ### Email
-*     id
-*     address
-*     valid
-
-* <niečo na práva, e.g. webadmin v ksp + obyčajný vedúci vo fks + moze upravovat nieco niekde inde  ---  vraj ma na to django modul, pozri, ci to tam nema nejak definovane, ak nie spravil by som nieco na styl props>
+* id
+* address
+* valid
+* <niečo na práva, e.g. webadmin v ksp + obyčajný vedúci vo fks + moze upravovat nieco niekde inde  --- vraj ma na to django modul, pozri, ci to tam nema nejak definovane, ak nie spravil by som nieco na styl props>
 
 ### Virtuálne objekty
 * Seminar (e.g. KMS, KSP, FKS, UFO, OI)
 * Action (e.g. sustredenie, splav, klub..)
 * Contest (e.g. 47. rocnik ksp)
 * Round (e.g. 1. kolo letnej casti)
-
-Úlohy, riešenia..
-Task
-
-### Submit
-*     task_id
-*     person_id
-*     …?
-* <nieco na body>
+* Úlohy, riešenia..
+* Task
+* Submit
+* * task_id
+* * person_id
+* * …?
+* * <nieco na body>
 
 
 
