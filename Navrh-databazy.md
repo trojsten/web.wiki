@@ -1,59 +1,43 @@
 Ľudia a inštitúcie
+
 Company
+* id
+* name
+* address_id
+* email_ids [] / ja(no) si myslim ze staci 1 email a nie id, rovno hodnota
 
-    id
-
-    name
-
-    address_id
-
-    email_ids [] / ja(no) si myslim ze staci 1 email a nie id, rovno hodnota
 Person
+*     id
+*     firstname
+*     surname
+*     gender
+*     birth date
+*     home_address_id
+*     corespondence_address_id
+*     email_ids [] / ja(no) si myslim ze staci 1 email a nie id, rovno hodnota
 
-    id
-
-    firstname
-
-    surname
-
-    gender
-
-    birth_date
-
-    home_address_id
-
-    corespondence_address_id
-
-    email_ids [] / ja(no) si myslim ze staci 1 email a nie id, rovno hodnota
 School
+*     id
+*     company_id
+*     short_name
+*     type (zakladna skola, stredna skola, vysoka skola, 8 rocne)
+*     address (correspondence + what goes with the institution)
 
-    id
-
-    company_id
-
-    short_name
-
-    type (zakladna skola, stredna skola, vysoka skola, 8 rocne)
-
-    address (correspondence + what goes with the institution)
 Person_props
+* person_id
+* property_type_id - mozno staci name
+* value
+* Property_type (číslo účtu, rodné číslo, telefon, kraj, velkost tricka, nick, rodič?..)
 
-person_id
+* id - mozno netreba
 
-property_type_id - mozno staci name
+* name
 
-value
-Property_type (číslo účtu, rodné číslo, telefon, kraj, velkost tricka, nick, rodič?..)
+* name_eng
 
-    id - mozno netreba
+* unique
 
-    name
-
-    name_eng
-
-    unique
-
-    validity_regex
+* validity_regex
 
        
 Person_settings
