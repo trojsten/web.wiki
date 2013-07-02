@@ -12,7 +12,7 @@
 
 ### School
 *     id (mozno staci unique short-name)
-*     short_name
+*     short_name (co/naco presne chce byt toto? treba to? .- Mio)
 *     full_name
 *     type (zakladna skola, stredna skola, vysoka skola, 8 rocne)
 *     address (correspondence + what goes with the institution)
