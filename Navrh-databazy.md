@@ -12,7 +12,7 @@
 
 ### School
 *     id (mozno staci unique short-name)
-*     short_name (co/naco presne chce byt toto? treba to? .- Mio --- Skratka skoly - pouziva FKS napr. v tlacenych vysledkovkach, staci napisat GJH, netreba pisat cele, dlhe meno. Okrem toho, Jano to chce pouzit miesto id)
+*     short_name
 *     full_name
 *     address (correspondence + what goes with the institution)
 
