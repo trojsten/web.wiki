@@ -5,16 +5,15 @@
 *     firstname
 *     surname
 *     gender
-*     birth date 
-*     home_address_id
-*     corespondence_address_id
+*     birth date
+*     (home_address_id // zrejme bude v properties)
+*     (corespondence_address_id // zrejme bude v properties)
 *     email
 
 ### School
 *     id (mozno staci unique short-name)
-*     short_name (co/naco presne chce byt toto? treba to? .- Mio)
+*     short_name (co/naco presne chce byt toto? treba to? .- Mio --- Skratka skoly - pouziva FKS napr. v tlacenych vysledkovkach, staci napisat GJH, netreba pisat cele, dlhe meno. Okrem toho, Jano to chce pouzit miesto id)
 *     full_name
-*     type (zakladna skola, stredna skola, vysoka skola, 8 rocne)
 *     address (correspondence + what goes with the institution)
 
 ### Person_props
@@ -39,9 +38,10 @@
 
 ### Student
 
-* person_id
+*     person_id
 *     school_id
 *     finish_year
+*     type (zakladna skola, stredna skola, vysoka skola, 8 rocne)
 
 ### Participant
 *     person_id
@@ -56,11 +56,8 @@
 *     postal_code
 *     country
 
-### Email
-* id
-* address
-* valid
-* <niečo na práva, e.g. webadmin v ksp + obyčajný vedúci vo fks + moze upravovat nieco niekde inde  --- vraj ma na to django modul, pozri, ci to tam nema nejak definovane, ak nie spravil by som nieco na styl props>
+
+<niečo na práva, e.g. webadmin v ksp + obyčajný vedúci vo fks + moze upravovat nieco niekde inde  --- vraj ma na to django modul, pozri, ci to tam nema nejak definovane, ak nie spravil by som nieco na styl props>
 
 ## Virtuálne objekty
 
