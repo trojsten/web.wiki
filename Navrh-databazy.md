@@ -3,6 +3,8 @@
 Nazov: regal alebo Rhaegal
 ![Rhaegal](http://people.ksp.sk/~janoh/files/rhaegal.png)
 
+Nechajme jednoducho všade id, aj tak tam bude pridané by default automaticky a bude jednoduchšie robiť medzi modelmi foreign key odkazy. Vnútornosti databázy (custom SQL 'n shit) by tak či tak nemalo byť potrebné riešiť.
+
 ### Person
 *     id
 *     firstname
