@@ -1,5 +1,8 @@
 ## Ľudia a inštitúcie
 
+Nazov: regal alebo Rhaegal
+![Rhaegal](http://people.ksp.sk/~janoh/files/rhaegal.png)
+
 ### Person
 *     id
 *     firstname
