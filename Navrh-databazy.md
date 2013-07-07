@@ -23,7 +23,7 @@ Nechajme jednoducho všade id, aj tak tam bude pridané by default automaticky a
 
 ### Person_props
 * person_id
-* property_type_id - mozno staci name
+* property_type_id - mozno staci name _(ak bude dobre editovatko, tak id by malo byt ok)_
 * value
 
 ### Property_type (číslo účtu, rodné číslo, telefon, kraj, velkost tricka, nick, rodič?..)
