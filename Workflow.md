@@ -6,7 +6,7 @@ Strucny popis toho ako by mal vyzerat vyvoj 1 feature
 4. Pull request  
 _Reviewer_  
 5. Request changes (Optional)  _//samozrejme autor feature clovek potom aplikuje zmeny a spravi novy pullrequest_   
-6. Merge pull request //Ak uz je vsetko OK
+6. Merge pull request _//Ak uz je vsetko OK_
 
 Pripadne si pozrite toto:  
 http://www.atlassian.com/git/workflows#!workflow-centralized
