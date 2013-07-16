@@ -1,7 +1,21 @@
-## Ľudia a inštitúcie
+Názov: regál alebo Rhaegal
 
-Nazov: regal alebo Rhaegal
+# Zloženie
+
+Hlavné tri časti databázy sú zatiaľ
+
+* People - Person, Address, School, Teacher ...
+
+* ??? - Contest, Year/Semester, Round, Task
+ 
+* ??? - Submits, ???
+
+Väčšina ostatných vecí (fórum, novinky, aktuality, zadania.. budú zrejme mimo regalu)
+
+
 ![Rhaegal](http://people.ksp.sk/~janoh/files/rhaegal.png)
+
+## Ľudia a inštitúcie
 
 Nechajme jednoducho všade id, aj tak tam bude pridané by default automaticky a bude jednoduchšie robiť medzi modelmi foreign key odkazy. Vnútornosti databázy (custom SQL 'n shit) by tak či tak nemalo byť potrebné riešiť.
 
@@ -72,13 +86,13 @@ Nechajme jednoducho všade id, aj tak tam bude pridané by default automaticky a
 ### Action (e.g. sustredenie, splav, klub..)
 * todo
 
-### Contest (e.g. 47. rocnik ksp)
+### Contest 47. rocnik ksp? alebo ksp bude jeden contest s viac ročníkmi?)
 * todo
 
 ### Round (e.g. 1. kolo letnej casti)
 * todo
 
-## Úlohy, riešenia..
+## Úlohy, riešenia.."
 
 ### Task
 * todo
