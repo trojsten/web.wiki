@@ -10,3 +10,7 @@ _Reviewer_
 
 Pripadne si pozrite toto:  
 http://www.atlassian.com/git/workflows#!workflow-centralized
+
+Co nepchat do gitu:
+- zakomentovany kod
+- nefunkcny kod (do vlastnej branche vprincipe mozte, ale je vhodne to mat v popise ze ten commit nie je funkcny)
