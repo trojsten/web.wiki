@@ -25,6 +25,9 @@ git checkout feature
 git rebase origin/master
 ```
 potom treba spravit _force_ push (co je jediny pripad kedy to chceme robit) - ale **treba si dat pozor**
+```
+git push origin feature --force
+```
 
 # Co nepchat do gitu:
 - zakomentovany kod
