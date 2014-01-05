@@ -8,6 +8,9 @@ _Reviewer_
 5. Request changes (Optional)  _//samozrejme autor feature clovek potom aplikuje zmeny a spravi novy pullrequest_   
 6. Merge pull request _//Ak uz je vsetko OK_
 
+Pripadne si pozrite toto:  
+http://www.atlassian.com/git/workflows#!workflow-centralized
+
 # Rebasovanie pullrequestu
 
 ```
@@ -22,9 +25,6 @@ git checkout feature
 git rebase origin/master
 ```
 potom treba spravit _force_ push (co je jediny pripad kedy to chceme robit) - ale **treba si dat pozor**
-
-Pripadne si pozrite toto:  
-http://www.atlassian.com/git/workflows#!workflow-centralized
 
 # Co nepchat do gitu:
 - zakomentovany kod
