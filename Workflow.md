@@ -11,17 +11,17 @@ _Reviewer_
 # Rebasovanie pullrequestu
 
 ```
-git checkout feature
-git rebase origin/master
-```
-by malo byt to co chceme alebo
-```
 git checkout master
 git pull origin master
 git checkout feature
 git rebase master
 ```
-potom treba spravit force push (co je jediny pripad kedy to chceme robit) - ale treba si dat pozor
+alebo skratene
+```
+git checkout feature
+git rebase origin/master
+```
+potom treba spravit _force_ push (co je jediny pripad kedy to chceme robit) - ale **treba si dat pozor**
 
 Pripadne si pozrite toto:  
 http://www.atlassian.com/git/workflows#!workflow-centralized
