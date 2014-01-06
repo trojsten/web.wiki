@@ -21,6 +21,7 @@ git rebase master
 ```
 alebo skratene
 ```
+git fetch
 git checkout feature
 git rebase origin/master
 ```
