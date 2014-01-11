@@ -1,5 +1,5 @@
-Zoznam zelanych ficurii: [https://github.com/trojsten/web/wiki/Specifikacia](https://github.com/trojsten/web/wiki/Specifikacia)
+Zoznam želaných fičúrií: [[Špecifikácia|Specifikacia]]
 
-Navrh databazy (okopirovane z Google Drive): [https://github.com/trojsten/web/wiki/Navrh-databazy](https://github.com/trojsten/web/wiki/Navrh-databazy)
+Návrh databázy (okopírované z Google Drive): [[Návrh databázy|Navrh-databazy]]
 
-Workflow ktory by sme mali dodrzovat pri vyvoji: https://github.com/trojsten/web/wiki/Workflow
+Workflow, ktorý by sme mali dodržovať pri vývoji: [[Workflow]]
