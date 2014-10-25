@@ -1,3 +1,5 @@
+**Táto vec je veľmi outdated**
+
 Názov: regál alebo Rhaegal
 
 # Zloženie
