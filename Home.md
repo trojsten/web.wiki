@@ -5,3 +5,5 @@ Návrh databázy (okopírované z Google Drive): [[Návrh databázy|Navrh-datab
 Workflow, ktorý by sme mali dodržovať pri vývoji: [[Workflow]]
 
 [[Návod na inštaláciu]]
+
+Oplatí sa prečítať si v [túto prezentáciu](http://slidedeck.io/accavdar/DjangoBestPractices)
