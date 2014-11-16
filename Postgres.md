@@ -1,4 +1,4 @@
-V postgres-e sa da nastavit odkial ma auto-increment generovat id-cka pomocou prikazu
+V postgres-e sa da nastavit odkial ma auto-increment generovat id-cka pomocou prikazu, nie že by ste to ever mali potrebovať...
 
     ALTER SEQUENCE <meno_tabulky>_<meno_stlpca>_seq RESTART WITH 1000;
 
