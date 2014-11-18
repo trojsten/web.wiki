@@ -6,6 +6,7 @@ Required:
 * liahen
 
 Optional:
+* beta
 * veduci (asi casom ani nebudeme potrebovat)
 
 
