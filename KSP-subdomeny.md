@@ -1,13 +1,15 @@
 Required:
 
+* . (obviously)
 * www
 * static
 * media
 * liahen
 * ipsc
-* mail (kvoli IMAP a SMTP, aj ked neviem ci na to nie su ine certifikaty)
+* mail (kvoli IMAP)
+* element (lebo toto actually handluje SMTP)
+* people (kvoli ACM napr.? -- presne tak, práve preto toto nie je optional)
 
 Optional:
-* beta
+* beta (nemyslím, že by malo byť optional, ale whatever.)
 * veduci (asi casom ani nebudeme potrebovat)
-* people (kvoli ACM napr.?)
