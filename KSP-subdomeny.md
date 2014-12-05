@@ -5,6 +5,7 @@ Required:
 * static
 * media
 * liahen
+* praks (alebo nieco podobne)
 * ipsc
 * mail (kvoli IMAP)
 * element (lebo toto actually handluje SMTP)
