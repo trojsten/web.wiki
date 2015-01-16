@@ -15,3 +15,4 @@
 * pridat notifikacie
 * nechcme veducich v opravovatku
 * poriadne analytics
+* nahlasit problem: email sa zle zalamuje
