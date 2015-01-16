@@ -16,3 +16,4 @@
 * nechcme veducich v opravovatku
 * poriadne analytics
 * nahlasit problem: email sa zle zalamuje
+* nadizajnovat maintenance a 404...
