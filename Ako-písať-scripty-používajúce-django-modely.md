@@ -10,3 +10,5 @@ dotenv.read_dotenv()  # read our configuratin
 from trojsten.regal.contests.models import Round
 print(Round.objects.get(pk=5))
 ```
+
+Je dobré mať náhodných scriptov čo najmenej a snažiť sa všetko rozumné zahrnúť do manage.py comandov alebo do admin interface.
