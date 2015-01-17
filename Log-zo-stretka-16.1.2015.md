@@ -3,6 +3,7 @@
 * chceme hodiny v teplomeri
 * chceme dropdown nadpis v zadaniach, vysledkovkach
 * chceme inline odovzdavatko
+* link na ulohu z odovzdavania
 * bug s freezovanim
 * stlpec ci su freeznute vysledky (pre kolo)
 * ajax vysledkovku
