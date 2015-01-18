@@ -4,7 +4,7 @@
 * [ ] chceme dropdown nadpis v zadaniach, vysledkovkach
 * [ ] chceme inline odovzdavatko
 * [ ] link na ulohu z odovzdavania
-* [ ] bug s freezovanim
+* [x] bug s freezovanim
 * [ ] stlpec ci su freeznute vysledky (pre kolo)
 * [ ] ajax vysledkovku
 * [ ] tlacitka vo vysledkovke hore(+tlacitko na zadania)
