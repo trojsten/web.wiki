@@ -1,5 +1,5 @@
 * [ ] chceme vertical alignment v zadaniach
-* [ ] chceme nbsp medzi cislom a popisom
+* [x] chceme nbsp medzi cislom a popisom
 * [ ] chceme hodiny v teplomeri
 * [ ] chceme dropdown nadpis v zadaniach, vysledkovkach
 * [ ] chceme inline odovzdavatko
