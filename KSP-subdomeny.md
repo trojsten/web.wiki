@@ -1,11 +1,13 @@
-Required:
-
-* . (obviously)
+Done:
 * www
 * static
 * media
+* prask
+
+Required:
+
+* . (obviously)
 * liahen
-* praks (alebo nieco podobne)
 * ipsc
 * mail (kvoli IMAP)
 * element (lebo toto actually handluje SMTP)
