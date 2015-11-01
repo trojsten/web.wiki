@@ -4,9 +4,12 @@
 2. git commit  
 3. git pull --rebase origin
 4. Pull request  
+5. Wait for review
+6a. Merge pull request _//If accepted by reviewer_
+6b. Apply changes and goto 5. _//otherwise_
 _Reviewer_  
-5. Request changes (Optional)  _//samozrejme autor feature clovek potom aplikuje zmeny a spravi novy pullrequest_   
-6. Merge pull request _//Ak uz je vsetko OK_
+5. Accept or Request changes
+
 
 Pripadne si pozrite toto:  
 http://www.atlassian.com/git/workflows#!workflow-centralized
