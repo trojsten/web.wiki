@@ -1,12 +1,13 @@
 # Strucny popis toho ako by mal vyzerat vyvoj 1 feature
 
-1. git checkout -b new_feature master  
-2. git commit  
-3. git pull --rebase origin
+1. `git checkout -b new_feature master` 
+2. `git commit`  
+3. `git pull --rebase origin`
 4. Pull request  
 5. Wait for review
-6a. Merge pull request _//If accepted by reviewer_
-6b. Apply changes and goto 5. _//otherwise_
+6. Merge pull request _If accepted by reviewer_
+  or Apply changes and goto 5. _otherwise_
+
 _Reviewer_  
 5. Accept or Request changes
 
