@@ -1,3 +1,9 @@
+# General
+
+* wiki
+
+# KSP
+
 Done:
 * www
 * static
