@@ -10,11 +10,12 @@
 7.  `pip install -r requirements.txt; pip install -r requirements.devel.txt`
 8.  zakomentovat django debug toolbar v settings/development.py
 9.  `./manage.py syncdb; ./manage.py migrate;`
-10.  `./manage.py loaddata trojsten/regal/people/fixtures/schools.json fixtures/schools.json ./trojsten/menu/fixtures/*.json
+10. odkomentovat django debug toolbar v settings/development.py
+11.  `./manage.py loaddata trojsten/regal/people/fixtures/schools.json fixtures/schools.json ./trojsten/menu/fixtures/*.json
 ` 
-11. `./manage.py createsuperuser`
-12.  ???
-13.  Profit!
+12. `./manage.py createsuperuser`
+13.  ???
+14.  Profit!
 
 Pokiaľ ste mali vytvorenú databázu pred tým, ako sme zaviedli South, treba
 vykonať nasledovný príkaz hneď ako pullnete commit, v ktorom bol zavedený
