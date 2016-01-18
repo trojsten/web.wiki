@@ -15,20 +15,6 @@
 ` 
 12. `./manage.py createsuperuser`
 13.  ???
-14.  Profit!
+14.  Profit! `./manage.py runserver`
 
-Pokiaľ ste mali vytvorenú databázu pred tým, ako sme zaviedli South, treba
-vykonať nasledovný príkaz hneď ako pullnete commit, v ktorom bol zavedený
-South:
-```bash
-for app in tasks people contests; do ./manage.py migrate trojsten.regal.$app 0001 --fake; done
-```
-
-Dôvod je ten, že South si v databáze značí, ktoré migrácie už boli
-aplikované a ktoré nie. Ak ste mali už vytvorenú databázu pred Southom,
-South nemá poznačené, že prvá verzia modelov z aplikácií tasks, people
-a contests je vytvorená, preto by sa ich snažil vytvoriť nanovo, čo sa
-nepodarí.
-
-Preto treba Southu povedať, že prvú migráciu má preskočiť a ostatné
-aplikovať normálne.
+pokial upgradujete z django 1.6 na django 1.8 prečítajte si https://github.com/trojsten/web/wiki/Upgrade-na-django-1.8
