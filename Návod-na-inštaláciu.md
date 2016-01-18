@@ -9,7 +9,7 @@
 6.  `cd web`
 7.  `pip install -r requirements.txt; pip install -r requirements.devel.txt`
 8.  zakomentovat django debug toolbar v settings/development.py
-9.  `./manage.py syncdb; ./manage.py migrate;`
+9.  `./manage.py migrate;`
 10. odkomentovat django debug toolbar v settings/development.py
 11.  `./manage.py loaddata trojsten/regal/people/fixtures/schools.json fixtures/schools.json ./trojsten/menu/fixtures/*.json
 ` 
