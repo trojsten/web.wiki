@@ -1,0 +1,2 @@
+- Demon sa na chadza tu:
+- Logy su tu: `/var/log/github-webhook-daemon.log` na elementovi
