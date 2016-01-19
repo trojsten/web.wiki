@@ -1,2 +1,2 @@
-- Demon sa na chadza tu: /usr/local/bin/github-webhook-daemon.py
+- Demon sa na chadza tu: /home/autodeploy/github-webhook-daemon/github-webhook-daemon.py
 - Logy su tu: `/var/log/github-webhook-daemon.log` na elementovi
