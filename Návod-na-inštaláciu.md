@@ -15,4 +15,8 @@
 13.  ???
 14.  Profit! `./manage.py runserver`
 
-pokial upgradujete z django 1.6 na django 1.8 prečítajte si https://github.com/trojsten/web/wiki/Upgrade-na-django-1.8
+## Troubleshooting
+
+- pokial upgradujete z django 1.6 na django 1.8 prečítajte si https://github.com/trojsten/web/wiki/Upgrade-na-django-1.8
+- pokial mate problem s instalaciou psycopg cez pip, mozte predtym skusit nainstalovat psycopg ako balicek, co nainstaluje vsetky zavislosti. Na debian systemoch je to spravite prikazom `sudo aptitude install python-psycopg2
+`. Alternativne zistite co vsetko vam k tomu treba.
