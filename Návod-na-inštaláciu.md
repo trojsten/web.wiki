@@ -13,13 +13,14 @@
 5.  `git clone git@github.com:trojsten/web.git`
 6.  `cd web`
 7.  `pip install -r requirements.txt; pip install -r requirements.devel.txt`
-9.  `./manage.py migrate;`
-11.  `./manage.py loaddata trojsten/regal/people/fixtures/schools.json fixtures/sites.json ./trojsten/menu/fixtures/*.json
+8.  `./manage.py migrate;`
+9.  `./manage.py loaddata trojsten/regal/people/fixtures/schools.json fixtures/sites.json ./trojsten/menu/fixtures/*.json
 ` 
-12. `./manage.py createsuperuser`
+10. `./manage.py createsuperuser`
 13.  ???
 14.  Profit! `./manage.py runserver`
 
+alternativne si mozte namiesto krokov _8-10_ stiahnut dump databazy zo servra a nahrat ho do db pomocou `psql trojtenweb < latest.sql`
 ## Troubleshooting
 
 - pokial upgradujete z django 1.6 na django 1.8 prečítajte si https://github.com/trojsten/web/wiki/Upgrade-na-django-1.8
