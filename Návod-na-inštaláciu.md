@@ -1,3 +1,8 @@
+## Prerekvizity
+- na instalaciu niektorych balickov treba python-dev `sudo aptitude install python-dev
+`
+
+## Instalacia
 1.  Nainštalovať CPython 2.7 (3.2 nepodporujeme kvôli django-wiki, akonáhle
     bude ten podporovať, prejdeme aj my), virtualenv, postgres
 2.  vytvorit postgres user-a a databazu pre trojsten
@@ -20,3 +25,4 @@
 - pokial upgradujete z django 1.6 na django 1.8 prečítajte si https://github.com/trojsten/web/wiki/Upgrade-na-django-1.8
 - pokial mate problem s instalaciou psycopg cez pip, mozte predtym skusit nainstalovat psycopg ako balicek, co nainstaluje vsetky zavislosti. Na debian systemoch je to spravite prikazom `sudo aptitude install python-psycopg2
 `. Alternativne zistite co vsetko vam k tomu treba.
+- pokial mate problem s instalaciou pillow, tu su zavislosti: https://pillow.readthedocs.org/en/latest/installation.html
