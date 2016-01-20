@@ -20,7 +20,7 @@
 13.  ???
 14.  Profit! `./manage.py runserver`
 
-alternativne si mozte namiesto krokov _8-10_ stiahnut dump databazy zo servra a nahrat ho do db pomocou `psql trojstenweb < latest.sql`
+alternativne si mozte namiesto krokov _8-10_ stiahnut dump databazy zo servra a nahrat ho do db pomocou `psql trojstenweb < latest.sql` (za trojstenweb dosaddte meno vasej DB)
 ## Troubleshooting
 
 - pokial upgradujete z django 1.6 na django 1.8 prečítajte si https://github.com/trojsten/web/wiki/Upgrade-na-django-1.8
