@@ -8,6 +8,7 @@ Tento manual by mal pomoct prekopat web z aktualneho stavu do cieloveho stavu.
 
 - administrátorské rozhranie 
 - ostatné veci, ktoré vidia iba vedúci
+- url-ky (asi, ak má niekto iný názor, môžme sa pobiť)
 
 ## Templaty
 
@@ -25,6 +26,9 @@ Ak hej, treba vyrobit PR do webu niekto to reviewne a ak to akceptuje, tak sa to
 
 ## Text v kóde
 Nemalo by ho byť veľa, ale občas sa tomu nedalo vyhnúť
+
+## Javascript
+Zatiaľ nepodporujeme. Ak bude treba, tak nejak poriešime.
 
 **ToDo:** dopísať túto časť
 
