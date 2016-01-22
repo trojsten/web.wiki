@@ -20,15 +20,17 @@ Potom treba vygenerovat novy prekladovy subor a dat tam originalny slovensky tex
 Prekladovy subor sa generuje takto: **ToDo**
 
 Potom treba skompilovat preklady a pozriet ci vsetko vyzera dobre aj po slovensky aj po anglicky.  
-Kompiluje sa to takto: **ToDo**  
+Kompiluje sa to [takto](https://github.com/trojsten/web/wiki/Kompilovanie-prekladov): `django-admin.py compilemessages`   
 Ak hej, treba vyrobit PR do webu niekto to reviewne a ak to akceptuje, tak sa to moze mergnut. Prekladove PR by mali mat label translation a nemali by obsahovat nic ine okrem prekladania.
 
 ## Text v kóde
 Nemalo by ho byť veľa, ale občas sa tomu nedalo vyhnúť
 
-**ToDo: ** dopísať túto časť
+**ToDo:** dopísať túto časť
 
 ## Tipy
+- Pozor na všelijaké _whitespace_ vrámci tagov, objavia sa v prekladových súboroch. Veci treba písať konzistentne.
+- Ak sa niečo dá reusovať, tak je dobré to reusovať.
 - Je dobré používať translation comments aj v kóde, aj v templatoch.
 Aktuálne to nepoužívame vôbec, ale nové veci by ich mali obsahovať aspoň tam kde je ich aspoň trošku treba.
 - Ak si narazil na niečó čo tu nie je, tak to sem dopíš, aby aj ostatní vedeli. Takisto oprav akúkoľvek chybu tu uvidíš.
