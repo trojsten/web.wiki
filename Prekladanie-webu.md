@@ -26,7 +26,7 @@ Na to aby sa dal pozrieť výsledok, je ešte treba reštartovať server. Ak má
 Pre zaciatok by som zacal s prekladom templatov, lebo toho je najviac:
 Studijny text k tomu je tu: https://docs.djangoproject.com/en/1.8/topics/i18n/translation/#internationalization-in-template-code --- cast o templatoch.
 
-Slovensky text v templatoch treba nahradit anglickym a obalit prislusnymi `{% trans %}` alebo {% blocktrans %} tagmi.
+Slovensky text v templatoch treba nahradit anglickym a obalit prislusnymi `{% trans %}` alebo `{% blocktrans %}` tagmi.
 
 ## Text v kóde
 Nemalo by ho byť veľa, ale občas sa tomu nedalo vyhnúť. Vačšina takýchto textov by sa mala nachádzať vo `views.py` alebo `forms.py` v jednotilvých appkách.
