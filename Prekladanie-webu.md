@@ -14,9 +14,9 @@ Tento manual by mal pomoct prekopat web z aktualneho stavu do cieloveho stavu.
 
 Prekladanie funguje tak, že sa originálne veci sa píšu v angličtine a potom sa vygeneruje prekladový súbor, ktorý obsahuje preklad anglickeho výrazu na slovenský.
 
-Prekladovy subor sa generuje tak, že  v adresári `trojsten` spustíme `django-admin makemessages`. To vyrobí súbor `locale/sk/LC_MESSAGES/django.mo`. Toto je ľudsky čitateľný súbor, ktorý zjednodušene obsahuje dvojice originálny text a preklad. Veľa vecí už má podporu prekladania a tak tento súbor ani na začiatku nebude prázdny a obsahuje veľa príkladov, ako generovať preklady.
+Prekladovy subor sa generuje tak, že  v adresári `trojsten` spustíme `django-admin makemessages`. To vyrobí súbor `locale/sk/LC_MESSAGES/django.po`. Toto je ľudsky čitateľný súbor, ktorý zjednodušene obsahuje dvojice originálny text a preklad. Veľa vecí už má podporu prekladania a tak tento súbor ani na začiatku nebude prázdny a obsahuje veľa príkladov, ako generovať preklady.
 
-Potom treba preklady skompilovať, čím sa vyrobí súbor `locale/sk/LC_MESSAGES/django.po`. Tento súbor je binárny a nie je vhodný na čítanie človekom alebo priamu úpravu, ale django používa práve tento súbor aby zobrazovalo texty správne.  
+Potom treba preklady skompilovať, čím sa vyrobí súbor `locale/sk/LC_MESSAGES/django.mo`. Tento súbor je binárny a nie je vhodný na čítanie človekom alebo priamu úpravu, ale django používa práve tento súbor aby zobrazovalo texty správne.  
 Kompiluje sa to [takto](https://github.com/trojsten/web/wiki/Kompilovanie-prekladov): `django-admin.py compilemessages`, opäť v adresári `trojsten`. 
 
 Na to aby sa dal pozrieť výsledok, je ešte treba reštartovať server. Ak máš spustený development server, môžeš ho ukončiť pomocou `Ctrl+C` a spustiť nový pomocou `./manage.py runserver` v root adresári repozitára.
