@@ -61,7 +61,7 @@ Veci je dobré commitovať po malých ucelených častiach. Aj pullrequesty je d
 - Ak sa niečo dá reusovať, tak je dobré to reusovať.
 - Je dobré používať translation comments aj v kóde, aj v templatoch.
 Aktuálne to nepoužívame vôbec, ale nové veci by ich mali obsahovať aspoň tam kde je ich aspoň trošku treba.
-- Ak si narazil na niečó čo tu nie je, tak to sem dopíš, aby aj ostatní vedeli. Takisto oprav akúkoľvek chybu tu uvidíš.
+- Ak si narazil na niečo, čo tu nie je, tak to sem dopíš, aby aj ostatní vedeli. Takisto oprav akúkoľvek chybu tu uvidíš.
 
 ## Známe problémy
 - Vygenerovanie prekladového súboru zakomentuje niektoré preklady, ktoré boli do súboru dané manuálne. Tieto preklady môžu pre začiatok zostať zakomentované, ale predtým ako sa preklad stane súčasťou ostrého webu, treba ich vrátiť.
