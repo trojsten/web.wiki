@@ -5,7 +5,7 @@
 ## Instalacia
 1.  Nainštalovať CPython 2.7 (3.2 nepodporujeme kvôli django-wiki, akonáhle
     bude ten podporovať, prejdeme aj my), virtualenv, postgres  
-    ubuntu: `sudo apt-get install posgresql postgresql-server-dev-9.4` pripadne ine verzie. 
+    ubuntu: `sudo apt-get install postgresql postgresql-server-dev-9.4` pripadne ine verzie. 
     Konfiguracia:
     - nastavime heslo: `sudo -u postgres psql postgres`, `\password postgres`
 2.  vytvorit postgres user-a a databazu pre trojsten
