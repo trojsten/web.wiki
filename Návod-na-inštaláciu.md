@@ -6,6 +6,7 @@
 1.  Nainštalovať CPython 2.7 (3.2 nepodporujeme kvôli django-wiki, akonáhle
     bude ten podporovať, prejdeme aj my), virtualenv, postgres  
     ubuntu: `sudo apt-get install posgresql postgresql-server-dev-9.4` pripadne ine verzie. 
+    Konfiguracia bid Basic Server Setup na https://help.ubuntu.com/community/PostgreSQL
 2.  vytvorit postgres user-a a databazu pre trojsten
   - odporucany sposob autentifikacie na linuxe je peer, s tym ze username je rovnaky ako login
   - do .env suboru treba potom nastavit `TROJSTENWEB_DATABASE_USER=username` 
