@@ -18,6 +18,7 @@
 5.  `git clone git@github.com:trojsten/web.git`
 6.  `cd web`
 7.  `pip install -r requirements.txt; pip install -r requirements.devel.txt`
+8.  (optional): Ak chceme databazu z datami, stiahneme: https://www.dropbox.com/s/n3twg2oxdqzpod2/1457953613.sql a importujeme prikazom `pg_restore -d trojsten < 1457953613.sql`
 8.  `./manage.py migrate;`
 9.  `./manage.py loaddata trojsten/regal/people/fixtures/schools.json fixtures/sites.json ./trojsten/menu/fixtures/*.json
 ` 
