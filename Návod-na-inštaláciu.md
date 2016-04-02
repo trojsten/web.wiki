@@ -8,9 +8,10 @@
     ubuntu: `sudo apt-get install posgresql postgresql-server-dev-9.4` pripadne ine verzie. 
     Konfiguracia:
     - nastavime heslo: `sudo -u postgres psql postgres`, `\password postgres`
-    - vyrobime usera
 2.  vytvorit postgres user-a a databazu pre trojsten
   - odporucany sposob autentifikacie na linuxe je peer, s tym ze username je rovnaky ako login
+  - vyrobime usera `CREATE USER username;` pridame mu pravo vyrabat db `ALTER USER username CREATEDB;`
+  - prihlasime sa ako `username` a vyrobime db `CREATE DB trojsten;`
   - do .env suboru treba potom nastavit `TROJSTENWEB_DATABASE_USER=username` 
 3.  `virtualenv --no-site-packages env-trojsten`
 4.  `. env-trojsten/bin/activate`
