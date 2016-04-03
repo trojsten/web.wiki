@@ -11,7 +11,7 @@
 2.  vytvorit postgres user-a a databazu pre trojsten
   - odporucany sposob autentifikacie na linuxe je peer, s tym ze username je rovnaky ako login
   - vyrobime usera `CREATE USER username;` pridame mu pravo vyrabat db `ALTER USER username CREATEDB;`
-  - prihlasime sa ako `username` a vyrobime db `CREATE DB trojsten;`
+  - prihlasime sa ako `username` a vyrobime db `CREATE DB trojsten;` (pripadne `CREATE DATABASE trojsten;` ak vam to nefunguje s db)
   - do .env suboru treba potom nastavit `TROJSTENWEB_DATABASE_USER=username` 
 3.  `virtualenv --no-site-packages env-trojsten`
 4.  `. env-trojsten/bin/activate`
