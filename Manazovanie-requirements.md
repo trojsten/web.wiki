@@ -1,0 +1,6 @@
+- requirementy pisu do requirements.in (pripadne .devel.in), s tym ze sa tam nepise verzia, ak to nie je nutne
+- potom treba pustit `./build_requirements.sh` (na tento ukon treba pip-tools, ktory je v devel requirementoch)
+    - build requirements updatuje verzie balickov, takze treba skontrolovat ci vsetko funguje s novymi verziami (toto casom poriesia aj testy)
+    - ak nieco nefunguje, treba nastavit obmedzenie na verziu do requirements.in k prislusnemu balicku, tak aby neinstaloval nic nefunkcne (a prekompilovat tym skriptom znovu)
+- devel requirementy teraz obsahuju vsetko (aj zakladne requirementy), takze na development staci instalovat tie
+- pip-tools umoznuje urobit `pip-sync requirements.devel.txt`, co sposobi ze vas virtualenv sa da do stavu podla requirementov (vratane odinstalovania veci co v nom nie su)
