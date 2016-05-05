@@ -68,7 +68,7 @@ Ciel je zjednodusit strukturu webu a rodelit ho do zopar samostatnych appiek, kt
 ## Dashboard
 - pre uzivatelov aj pre veducich (budu tam ine info)
 - subor najdolezitejsich informacii pre daneho cloveka
-- terminy, najnovsie novinky, linky k podstatnym veciam
+- terminy, najnovsie novinky, linky k podstatnym veciam (zadania, pre ucastnikov, opravovanie pre veducich...)
 
 ## Kalendar
 - vseobecny kalendar vsetkeho v trojstene (robi Maja)
@@ -76,7 +76,8 @@ Ciel je zjednodusit strukturu webu a rodelit ho do zopar samostatnych appiek, kt
 ## Ankety
 - ankety k sustredkam, pripadne inym akciam alebo veciam (robi Baska)
 
-
+## File manager
+- appka, ktora umozni mat uzasne uploadovatko pre rozne veci, a nasledne manazovat uploadovane subory (robi sysel)
 
 
 
