@@ -1,6 +1,6 @@
 ## Updatovanie zmien z remote repo
 - `git pull` alebo `git pull --rebase` alebo `git pull --rebase origin master` (posledne rebasne branch na aktualneho mastra)
-- `fab after_pull` - nainstaluje requirementy, zmigruje databázu, skompiluje preklady
+- `fab local after_pull` - nainstaluje requirementy, zmigruje databázu, skompiluje preklady
 
 ## Návody
 [[Návod na inštaláciu]]
