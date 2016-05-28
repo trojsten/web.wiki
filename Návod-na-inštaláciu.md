@@ -23,7 +23,7 @@
 9.  `./manage.py loaddata trojsten/regal/people/fixtures/schools.json fixtures/sites.json ./trojsten/menu/fixtures/*.json
 ` 
 10. `./manage.py createsuperuser`
-13.  ???
+13. `cd trojsten; python ../manage.py compilemessages; cd ..`
 14.  Profit! `./manage.py runserver`
 
 alternativne si mozte namiesto krokov _8-10_ stiahnut dump databazy zo servra a nahrat ho do db pomocou `psql trojstenweb < latest.sql` (za trojstenweb dosaddte meno vasej DB)
