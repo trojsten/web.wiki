@@ -38,3 +38,7 @@ operations = [
 5. Posquashujeme foreign key migracie
   - aby sme vedeli migrovat z cistej db, chceme sa zbavit starych zavislosti na neexistujuci model
   - squashneme vsetky migracie kde sa vyskytoval OldApp FK, a zmazeme ho zo squashovanych migracii ak tam nahodou zostal
+
+
+## Poznamka na zaver
+Ak sme generovali squash pomocou djanga 1.9 a py2.7, umazeme `b` z b'...' stringov aby nam to behalo aj s py3
