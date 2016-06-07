@@ -41,4 +41,4 @@ operations = [
 
 
 ## Poznamka na zaver
-Ak sme generovali squash pomocou djanga 1.9 a py2.7, umazeme `b` z b'...' stringov aby nam to behalo aj s py3
+Ak sme generovali squash pomocou djanga 1.9 a py2.7, umazeme `b` z `b'...'` stringov aby nam to behalo aj s py3
