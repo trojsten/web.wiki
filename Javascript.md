@@ -1,4 +1,4 @@
-# Integracia kompilovaneho JS do Djanga
+## Integracia kompilovaneho JS do Djanga
 
 - nesnazit sa integrovat js do djanga
 - mat js_src v kazdej appke, kde budu js zdrojaky, ktore mozu obsahovat cokolvek (ES6, JSX, require...)
