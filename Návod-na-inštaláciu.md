@@ -2,6 +2,9 @@
 - na instalaciu niektorych balickov treba python-dev `sudo aptitude install python-dev
 `
 
+- na macu treba nainstalovat *gettext* (aj nalinkovat)
+
+
 ## Instalacia
 1.  Nainštalovať CPython 2.7 (3.2 nepodporujeme kvôli django-wiki, akonáhle
     bude ten podporovať, prejdeme aj my), virtualenv, postgres  
