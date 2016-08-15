@@ -27,7 +27,8 @@
 ` 
 10. `./manage.py createsuperuser`
 13. `cd trojsten; python ../manage.py compilemessages; cd ..`
-14.  Profit! `./manage.py runserver`
+14. `./run_login` (alternativne si mozte nastavit `TROJSTENWEB_LOGIN_PROVIDER_URL=https://betalogin.trojsten.sk`)
+15.  Profit! `./manage.py runserver`
 
 alternativne si mozte namiesto krokov _8-10_ stiahnut dump databazy zo servra a nahrat ho do db pomocou `psql trojstenweb < latest.sql` (za trojstenweb dosaddte meno vasej DB)
 ## Troubleshooting
