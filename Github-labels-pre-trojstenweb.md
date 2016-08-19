@@ -15,7 +15,7 @@ Predtým, než sa rozhodneš vytvoriť **nový label pre issues**, prečítaj si
 ## Skupiny labelov
 Aby sa dalo v issues dobre vyhľadávať, každá issue by mala mať čo najviac labelov - z každej kategórie jeden:
 - **app** - 1-to-1 na appky v trojstenwebe, appky mimo trojstenwebu (news, tips) majú vlastné zoznamy issues
-- **lvl** (beginner, intermediate, expert) - ako kvalifikovaný musíš byť
+- **lvl** (beginner, intermediate, expert) - ako kvalifikovaný človek by mal robiť danú vec (možno chceme aby nejakú ľahkú issue robil skúsený človek, nech je fakt dobre spravená)
 - **time** - quick = menej ako jeden deň, long = čokoľvek dlhšie
 - **type** (bug, feature, question, research, ...) - akú činnosť budeš vykonávať pri plnení issue
 - **area** (UX, CSS, security, ...) - o akej oblasti musíš vedieť / naučiť sa, aby si mohol plniť issue
