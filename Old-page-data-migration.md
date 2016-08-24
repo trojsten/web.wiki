@@ -9,6 +9,7 @@ It highly depends on the original state of your articles, however, manual migrat
 Automatically copy all the old users, without any login info and store the id mapping. Let users create their new credentials and then merge them (using merge tool). Don't forget to update id mappings accordingly.
 
 **TODO:** Example script
+https://github.com/trojsten/web/blob/master/trojsten/people/management/commands/migrate_people_from_kaspar.py
 
 ## Semesters, Rounds, Tasks, Statements, Solutions and Results
 
