@@ -1,8 +1,13 @@
 ## Prerekvizity
-- na instalaciu niektorych balickov treba python-dev `sudo aptitude install python-dev
-`
-
+- na instalaciu niektorych balickov treba python-dev `sudo aptitude install python-dev`
 - na macu treba nainstalovat *gettext* (aj nalinkovat)
+- na FreeBSD treba nainstalovat (zavislosti pillow-u a psycopg2):
+  - `databases/postgresql95-client`
+  - `graphics/jpeg`
+  - `graphics/tiff`
+  - `graphics/webp`
+  - `graphics/lcms2`
+  - `print/freetype2`
 
 
 ## Instalacia
