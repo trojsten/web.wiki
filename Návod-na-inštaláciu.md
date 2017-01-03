@@ -10,12 +10,11 @@
   - `print/freetype2`
 
 
-## Instalacia
-1.  Nainštalovať CPython 2.7 (3.2 nepodporujeme kvôli django-wiki, akonáhle
-    bude ten podporovať, prejdeme aj my), virtualenv, postgres  
+## Inštalácia (Python 2.7)
+1.  Nainštalovať CPython 2.7, virtualenv, postgres  
     ubuntu: `sudo apt-get install postgresql postgresql-server-dev-9.4` pripadne ine verzie. 
     Konfiguracia:
-    - nastavime heslo: `sudo -u postgres psql postgres`, `\password postgres`
+    - nastavime heslo: `sudo -u postgres psql postgres`, `\password postgres`    
 2.  vytvorit postgres user-a a databazu pre trojsten
   - odporucany sposob autentifikacie na linuxe je peer, s tym ze username je rovnaky ako login
   - vyrobime usera `CREATE USER username;` pridame mu pravo vyrabat db `ALTER USER username CREATEDB;`
@@ -36,6 +35,16 @@
 15.  Profit! `./manage.py runserver`
 
 alternativne si mozte namiesto krokov _8-10_ stiahnut dump databazy zo servra a nahrat ho do db pomocou `psql trojstenweb < latest.sql` (za trojstenweb dosaddte meno vasej DB)
+
+
+## Alternatívna inštalácia (Python 3.5)
+Postupujeme rovnakým spôsobom ako pri inštalácii v python 2.7, s niektorými výnimkami:
+
+- V prvom kroku nainštalujeme Python 3.5 namiesto 2.7
+- V treťom kroku povieme virtualenv-u nech vytvára 3.5-kový virtualenv `virtualenv -p $(which python3) --no-site-packages env-trojsten`
+- Pred 7. krokom nainštalujeme pip-tools pomocou `pip install pip-tools`
+- Vždy pred inštalovaním requirementov ich prerobíme na trojkové pomocou `bash build_requirements.sh` (vrátane prvého inštalovania requirementov v 7. kroku)
+
 ## Troubleshooting
 
 - pokial upgradujete z django 1.6 na django 1.8 prečítajte si https://github.com/trojsten/web/wiki/Upgrade-na-django-1.8
