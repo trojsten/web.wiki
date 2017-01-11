@@ -1,0 +1,5 @@
+- `BETA` je automaticky updatovana s `master` branchou. Ludia s ssh pristupom na betu mozu docasne branchu na bete zmenit, avsak zmeni sa naspat na mastra vzdy ked sa do mastra nieco pushne.
+- `PROD` je automaticky updatovany na najnovsi tagged commit v mastrovi. Na tagovanie pouzivame bumpversion a semantic versioning. Ludia s git-write pristupom mozu pustit deploy pouzitim tychto 3 prikazov:
+  - `bumpversion {major|minor|patch}`
+  - `git push --tags`
+  - `git push origin master`
