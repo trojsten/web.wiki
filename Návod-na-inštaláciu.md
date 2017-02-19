@@ -27,7 +27,7 @@
 7.  `pip install -r requirements.devel.txt`
 8.  (optional): Ak chceme databazu z datami, stiahneme: https://people.ksp.sk/~sysel/web/sanitized-16-06-06.sql a importujeme prikazom `pg_restore -d trojsten < sanitized-16-06-06.sql`
 8.  `./manage.py migrate;`
-9.  `./manage.py loaddata trojsten/regal/people/fixtures/schools.json fixtures/sites.json ./trojsten/menu/fixtures/*.json
+9.  `./manage.py loaddata trojsten/people/fixtures/schools.json trojsten/fixtures/sites.json trojsten/menu/fixtures/*.json
 ` 
 10. `./manage.py createsuperuser`
 13. `cd trojsten; python ../manage.py compilemessages; cd ..`
