@@ -11,6 +11,8 @@ Oplatí sa prečítať si v [túto prezentáciu](http://slidedeck.io/accavdar/D
 
 [[Manazovanie requirements]]
 
+Uzitocna vec ked chcet robit class based views: http://ccbv.co.uk/
+
 ***
 ### Outdated:
 Zoznam želaných fičúrií: [[Špecifikácia|Specifikacia]]
