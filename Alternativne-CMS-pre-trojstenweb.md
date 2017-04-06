@@ -6,8 +6,6 @@ Ako zbierka vedomosti a pod, sa ale zrejme stale wiki system hodi viac, toz by s
 Vyhoda django-wiki je ze je to pomerne maly projekt a lahko sa tam fixuju veci. Nevyhoda je ze je to maly projekt a treba tam obcas fixovat veci.
 
 Moznosti su:
-* django-cms
-* https://wagtail.io/features/
-* nechat si django-wiki a dokodit tam potrebne veci (napr. poriadny editor, s dobrou podporou obrazkov a pod).
+https://djangopackages.org/grids/g/cms/
 
 Ak sa rozhodneme zmenit CMS, musime zaroven aj premigrovat vsetok obsah a musime zarucit ze CMS zvlada vsetko co potrebujeme.
