@@ -26,6 +26,7 @@
 6.  `cd web`
 7.  `pip install -r requirements.devel.txt`
 8.  (optional): Ak chceme databazu z datami, stiahneme: https://people.ksp.sk/~sysel/web/sanitized-16-06-06.sql a importujeme prikazom `pg_restore -d trojsten < sanitized-16-06-06.sql`
+Ak by hento nefungovalo, skuste na elementovy `/home/vlejd/data/trojstenweb.sql`
 8.  `./manage.py migrate;`
 9.  `./manage.py loaddata trojsten/people/fixtures/schools.json trojsten/fixtures/sites.json trojsten/menu/fixtures/*.json
 ` 
