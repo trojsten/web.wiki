@@ -46,6 +46,14 @@ They can be found in my (vlejd) home directory on element `/home/vlejd/data/`
 
 Run `https://github.com/trojsten/web/blob/master/trojsten/people/management/commanda/migrate_30rokovfks1_csv.py` and `https://github.com/trojsten/web/blob/master/trojsten/people/management/commanda/migrate_30rokovfks2_csv.py`. Note that each one of these is for one file (those have two formats).
 
+## Scripts
+
+WARNING. Those scripts will not write to database by default! They run on "dry mode" by default.
+
+Scripts described above have two common switches. `--fast` will only migrate small portion of user. You can check if everything is set up correctly and `--wet_run` will actually write something to database. 
+
+
+
 
 ## Semesters, Rounds, Tasks, Statements, Solutions and Results
 
