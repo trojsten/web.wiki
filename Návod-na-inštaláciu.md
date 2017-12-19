@@ -1,3 +1,11 @@
+## Docker Kontajner
+
+```
+docker build . -t trojsten-web
+docker run -i -e PYTHONUNBUFFERED=0 -v /cesta/trojsten/media:/var/media -p 127.0.0.1:8000:8000 trojsten-web
+```
+Nahradiť `cesta` vašou cestou k `media` adresáru repozitára.
+
 ## Prerekvizity
 - na instalaciu niektorych balickov treba python-dev `sudo aptitude install python-dev`
 - na macu treba nainstalovat *gettext* (aj nalinkovat)
