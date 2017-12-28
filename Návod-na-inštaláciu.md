@@ -1,11 +1,3 @@
-## Docker Kontajner
-
-```
-docker build . -t trojsten-web
-docker run -i -e PYTHONUNBUFFERED=0 -v /cesta/trojsten/media:/var/media -p 127.0.0.1:8000:8000 trojsten-web
-```
-Nahradiť `cesta` vašou cestou k `media` adresáru repozitára.
-
 ## Prerekvizity
 - na instalaciu niektorych balickov treba python-dev `sudo aptitude install python-dev`
 - na macu treba nainstalovat *gettext* (aj nalinkovat)
@@ -26,7 +18,7 @@ Nahradiť `cesta` vašou cestou k `media` adresáru repozitára.
 2.  vytvorit postgres user-a a databazu pre trojsten
   - odporucany sposob autentifikacie na linuxe je peer, s tym ze username je rovnaky ako login
   - vyrobime usera `CREATE USER username;` pridame mu pravo vyrabat db `ALTER USER username CREATEDB;`
-  - prihlasime sa ako `username` a vyrobime db `CREATE DB trojsten;` (pripadne `CREATE DATABASE trojsten;` ak vam to nefunguje s db)
+  - prihlasime sa ako `username` a vyrobime db `CREATE DATABASE trojsten;` alebo z command line `createdb trojsten`
   - do .env suboru treba potom nastavit `TROJSTENWEB_DATABASE_USER=username` 
 3.  `virtualenv --no-site-packages env-trojsten`
 4.  `. env-trojsten/bin/activate`
@@ -53,6 +45,14 @@ Postupujeme rovnakým spôsobom ako pri inštalácii v python 2.7, s niektorými
 - V treťom kroku povieme virtualenv-u nech vytvára 3.5-kový virtualenv `virtualenv -p $(which python3) --no-site-packages env-trojsten`
 - Pred 7. krokom nainštalujeme pip-tools pomocou `pip install pip-tools`
 - Vždy pred inštalovaním requirementov ich prerobíme na trojkové pomocou `bash build_requirements.sh` (vrátane prvého inštalovania requirementov v 7. kroku)
+
+## Docker Kontajner (este sa na tom pracuje)
+
+```
+docker build . -t trojsten-web
+docker run -i -e PYTHONUNBUFFERED=0 -v /cesta/trojsten/media:/var/media -p 127.0.0.1:8000:8000 trojsten-web
+```
+Nahradiť `cesta` vašou cestou k `media` adresáru repozitára.
 
 ## Troubleshooting
 
