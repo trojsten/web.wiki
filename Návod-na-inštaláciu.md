@@ -1,7 +1,39 @@
+# Návod
+
 ## Prerekvizity
-- na instalaciu niektorych balickov treba python-dev `sudo aptitude install python-dev`
-- na macu treba nainstalovat *gettext* (aj nalinkovat)
-- na FreeBSD treba nainstalovat (zavislosti pillow-u a psycopg2):
+
+- git (duh)
+- [Docker](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/)
+- [docker-compose](https://docs.docker.com/compose/install/#install-compose)
+
+## Inštalácia
+
+1. `~/ $ git clone git@github.com:trojsten/web.git`
+2. `~/ $ cd trojsten/web`
+3. `~/trojsten/web $ docker-compose up`
+4. Zoženieme si dump databázy a restorneme pomocou
+   ```bash
+   pg_restore -h 172.18.0.2 --no-owner --clean -U trojsten -d trojsten trojstenweb-2018-01-21.sql
+   ```
+   `trojstenweb-2018-01-21.sql` prípadne nahradíť názvom zohnatého dumpu.
+   [TENTO](https://people.ksp.sk/~sysel/web/sanitized-16-06-06.sql)
+   možno ešte funguje, inak sa treba popýtať niekoho, pretože sú v ňom
+   zvyčajne citlivé dáta. TODO: poriešiť tento problém.
+5. `~/trojsten/web $ docker-compose run web ./manage.py migrate`
+6. `~/trojsten/web $ docker-compose run web ./manage.py createsuperuser`
+7. Vypneme (napr. s Ctrl+C) `docker-compose` a opäť ho spustíme -
+   `~/trojsten/web $ docker-compose up`.
+8. Profit! Odteraz pokiaľ chceme začať robiť na projekte, stačí spustiť
+   `~/trojsten/web $ docker-compose up`.
+
+## Starý návod
+
+### Prerekvizity
+
+- na inštaláciu niektorých balíčkov treba python-dev
+  `sudo aptitude install python-dev`
+- na macu treba nainštalovať *gettext* (aj nalinkovať)
+- na FreeBSD treba nainštalovať (zavislosti pillow-u a psycopg2):
   - `databases/postgresql95-client`
   - `graphics/jpeg`
   - `graphics/tiff`
@@ -9,54 +41,68 @@
   - `graphics/lcms2`
   - `print/freetype2`
 
+### Inštalácia (Python 2.7)
 
-## Inštalácia (Python 2.7)
-1.  Nainštalovať CPython 2.7, virtualenv, postgres  
-    ubuntu: `sudo apt-get install postgresql postgresql-server-dev-9.4` pripadne ine verzie. 
-    Konfiguracia:
-    - nastavime heslo: `sudo -u postgres psql postgres`, `\password postgres`    
-2.  vytvorit postgres user-a a databazu pre trojsten
-  - odporucany sposob autentifikacie na linuxe je peer, s tym ze username je rovnaky ako login
-  - vyrobime usera `CREATE USER username;` pridame mu pravo vyrabat db `ALTER USER username CREATEDB;`
-  - prihlasime sa ako `username` a vyrobime db `CREATE DATABASE trojsten;` alebo z command line `createdb trojsten`
-  - do .env suboru treba potom nastavit `TROJSTENWEB_DATABASE_USER=username` 
-3.  `virtualenv --no-site-packages env-trojsten`
-4.  `. env-trojsten/bin/activate`
-5.  `git clone git@github.com:trojsten/web.git`
-6.  `cd web`
-7.  `pip install -r requirements.devel.txt`
-8.  (optional): Ak chceme databazu z datami, stiahneme: https://people.ksp.sk/~sysel/web/sanitized-16-06-06.sql a importujeme prikazom `pg_restore -d trojsten < sanitized-16-06-06.sql`
-Ak by hento nefungovalo, skuste na elementovy `/home/vlejd/data/trojstenweb.sql`
-8.  `./manage.py migrate;`
-9.  `./manage.py loaddata trojsten/people/fixtures/schools.json trojsten/fixtures/sites.json trojsten/menu/fixtures/*.json
-` 
-10. `./manage.py createsuperuser`
-13. `cd trojsten; python ../manage.py compilemessages; cd ..`
-14. `./run_login.sh` (alternativne si mozte nastavit `TROJSTENWEB_LOGIN_PROVIDER_URL=https://betalogin.trojsten.sk`)
-15.  Profit! `./manage.py runserver`
+1. Nainštalovať CPython 2.7, virtualenv, postgres
+    ubuntu: `sudo apt-get install postgresql postgresql-server-dev-9.4`
+    prípadne iné verzie.
+    Konfigurácia:
+    - nastavíme heslo: `sudo -u postgres psql postgres`, `\password postgres`
 
-alternativne si mozte namiesto krokov _8-10_ stiahnut dump databazy zo servra a nahrat ho do db pomocou `psql trojstenweb < latest.sql` (za trojstenweb dosaddte meno vasej DB)
+2. Vytvoriť postgres user-a a databázu pre trojsten
+    - odporúčaný spôsob autentifikácie na linuxe je peer, s tým že username je
+      rovnaký ako login
+    - vyrobíme usera `CREATE USER username;` pridáme mu právo vyrábať db
+      `ALTER USER username CREATEDB;`
+    - prihlásime sa ako `username` a vyrobíme db `CREATE DATABASE trojsten;`
+      alebo z command line `createdb trojsten`
+    - do .env suboru treba potom nastaviť `TROJSTENWEB_DATABASE_USER=username`
 
+3. `virtualenv --no-site-packages env-trojsten`
+4. `. env-trojsten/bin/activate`
+5. `git clone git@github.com:trojsten/web.git`
+6. `cd web`
+7. `pip install -r requirements.devel.txt`
+8. (optional): Ak chceme databázu s dátami, stiahneme:
+    `https://people.ksp.sk/~sysel/web/sanitized-16-06-06.sql` a importujeme
+    prikazom `pg_restore -d trojsten < sanitized-16-06-06.sql`
+    - Ak by hento nefungovalo, skúste na elementovy
+      `/home/vlejd/data/trojstenweb.sql`
 
-## Alternatívna inštalácia (Python 3.5)
-Postupujeme rovnakým spôsobom ako pri inštalácii v python 2.7, s niektorými výnimkami:
+9. `./manage.py migrate;`
+10. `./manage.py loaddata trojsten/people/fixtures/schools.json trojsten/fixtures/sites.json trojsten/menu/fixtures/*.json`
+11. `./manage.py createsuperuser`
+12. `cd trojsten; python ../manage.py compilemessages; cd ..`
+13. `./run_login.sh` (alternatívne si môžete nastaviť
+    `TROJSTENWEB_LOGIN_PROVIDER_URL=https://betalogin.trojsten.sk`)
+14. Profit! `./manage.py runserver`
+
+Alternatívne si môžete namiesto krokov _8-10_ stiahnuť dump databázy zo servera
+a nahrať ho do db pomocou `psql trojstenweb < latest.sql` (za trojstenweb
+dosadte meno vašej DB).
+
+### Alternatívna inštalácia (Python 3.5)
+
+Postupujeme rovnakým spôsobom ako pri inštalácii v python 2.7, s niektorými
+výnimkami:
 
 - V prvom kroku nainštalujeme Python 3.5 namiesto 2.7
-- V treťom kroku povieme virtualenv-u nech vytvára 3.5-kový virtualenv `virtualenv -p $(which python3) --no-site-packages env-trojsten`
+- V treťom kroku povieme virtualenv-u nech vytvára 3.5-kový virtualenv
+  `virtualenv -p $(which python3) --no-site-packages env-trojsten`
 - Pred 7. krokom nainštalujeme pip-tools pomocou `pip install pip-tools`
-- Vždy pred inštalovaním requirementov ich prerobíme na trojkové pomocou `bash build_requirements.sh` (vrátane prvého inštalovania requirementov v 7. kroku)
+- Vždy pred inštalovaním requirementov ich prerobíme na trojkové pomocou
+  `bash build_requirements.sh` (vrátane prvého inštalovania requirementov
+  v 7. kroku)
 
-## Docker Kontajner (este sa na tom pracuje)
+### Troubleshooting
 
-```
-docker build . -t trojsten-web
-docker run -i -e PYTHONUNBUFFERED=0 -v /cesta/trojsten/media:/var/media -p 127.0.0.1:8000:8000 trojsten-web
-```
-Nahradiť `cesta` vašou cestou k `media` adresáru repozitára.
-
-## Troubleshooting
-
-- pokial upgradujete z django 1.6 na django 1.8 prečítajte si https://github.com/trojsten/web/wiki/Upgrade-na-django-1.8
-- pokial mate problem s instalaciou psycopg cez pip, mozte predtym skusit nainstalovat psycopg ako balicek, co nainstaluje vsetky zavislosti. Na debian systemoch je to spravite prikazom `sudo aptitude install python-psycopg2
-`. Alternativne zistite co vsetko vam k tomu treba.
-- pokial mate problem s instalaciou pillow, tu su zavislosti: https://pillow.readthedocs.org/en/latest/installation.html
+- pokiaľ upgradujete z django 1.6 na django 1.8 prečítajte si
+  [TOTO](https://github.com/trojsten/web/wiki/Upgrade-na-django-1.8)
+- pokiaľ máte problém s inštaláciou psycopg cez pip, môžete predtým skúsiť
+  nainštalovať psycopg ako balíček, čo nainštalujete všetky závislosti. Na
+  debian systémoch to spravíte príkazom
+  `sudo aptitude install python-psycopg2`. Alternatívne zistite,čo všetko vám
+  k tomu treba.
+- pokiaľ máte problém s inštaláciou pillow,
+  [TU](https://pillow.readthedocs.org/en/latest/installation.html) sú
+  závislosti
