@@ -4,15 +4,18 @@
 
 - git (duh)
 - [Docker](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/)
+  - Ak nechceme stále sudo-vať, tak po inštalácií pridať svojho usera do
+    group-y `docker`
+  - Ak vám to systém nespustí automaticky, treba spustiť docker service
 - [docker-compose](https://docs.docker.com/compose/install/#install-compose)
 
 ## Inštalácia
 
 1. `~/ $ git clone git@github.com:trojsten/web.git`
-1. `~/ $ cd web`
-1. `~/web $ docker-compose up`
-1. Otvorime druhu konzolu
-1. Zoženieme si dump databázy a restorneme pomocou
+2. `~/ $ cd web`
+3. `~/web $ docker-compose up`
+4. Otvorime druhu konzolu
+5. Zoženieme si dump databázy a restorneme pomocou
    ```bash
    pg_restore -h 172.18.0.2 --no-owner --clean -U trojsten -d trojsten trojstenweb-2018-01-21.sql
    ```
@@ -20,11 +23,11 @@
    [TENTO](https://people.ksp.sk/~sysel/web/sanitized-16-06-06.sql)
    možno ešte funguje, inak sa treba popýtať niekoho, pretože sú v ňom
    zvyčajne citlivé dáta. TODO: poriešiť tento problém.
-1. `~/web $ docker-compose run web ./manage.py migrate`
-1. `~/web $ docker-compose run web ./manage.py createsuperuser`
-1. Vypneme (napr. s Ctrl+C) `docker-compose` a opäť ho spustíme -
+6. `~/web $ docker-compose run web ./manage.py migrate`
+7. `~/web $ docker-compose run web ./manage.py createsuperuser`
+8. Vypneme (napr. s Ctrl+C) `docker-compose` a opäť ho spustíme -
    `~/web $ docker-compose up`.
-1. Profit! Odteraz pokiaľ chceme začať robiť na projekte, stačí spustiť
+9. Profit! Odteraz pokiaľ chceme začať robiť na projekte, stačí spustiť
    `~/web $ docker-compose up`.
 
 ## Starý návod
