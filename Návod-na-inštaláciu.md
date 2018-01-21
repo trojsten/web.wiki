@@ -9,9 +9,10 @@
 ## Inštalácia
 
 1. `~/ $ git clone git@github.com:trojsten/web.git`
-2. `~/ $ cd web`
-3. `~/web $ docker-compose up`
-4. Zoženieme si dump databázy a restorneme pomocou
+1. `~/ $ cd web`
+1. `~/web $ docker-compose up`
+1. Otvorime druhu konzolu
+1. Zoženieme si dump databázy a restorneme pomocou
    ```bash
    pg_restore -h 172.18.0.2 --no-owner --clean -U trojsten -d trojsten trojstenweb-2018-01-21.sql
    ```
@@ -19,11 +20,11 @@
    [TENTO](https://people.ksp.sk/~sysel/web/sanitized-16-06-06.sql)
    možno ešte funguje, inak sa treba popýtať niekoho, pretože sú v ňom
    zvyčajne citlivé dáta. TODO: poriešiť tento problém.
-5. `~/web $ docker-compose run web ./manage.py migrate`
-6. `~/web $ docker-compose run web ./manage.py createsuperuser`
-7. Vypneme (napr. s Ctrl+C) `docker-compose` a opäť ho spustíme -
+1. `~/web $ docker-compose run web ./manage.py migrate`
+1. `~/web $ docker-compose run web ./manage.py createsuperuser`
+1. Vypneme (napr. s Ctrl+C) `docker-compose` a opäť ho spustíme -
    `~/web $ docker-compose up`.
-8. Profit! Odteraz pokiaľ chceme začať robiť na projekte, stačí spustiť
+1. Profit! Odteraz pokiaľ chceme začať robiť na projekte, stačí spustiť
    `~/web $ docker-compose up`.
 
 ## Starý návod
