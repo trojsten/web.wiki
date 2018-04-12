@@ -15,7 +15,7 @@
 2. `~/ $ cd web`
 3. `~/web $ docker-compose up`
 4. Otvorime druhu konzolu
-5. Zoženieme si dump databázy a restorneme pomocou
+5. Zoženieme si dump databázy (spytame sa napr. na slacku) a restorneme pomocou
    ```bash
    docker-compose up -d db
    # nájdeme id kontajnera cez "docker ps -a", bude mať napravo pri mene "web_db_1", id má tvar "0babdccdd907"
@@ -25,10 +25,7 @@
    ```bash
    pg_restore -h 172.18.0.2 --no-owner --clean -U trojsten -d trojsten trojstenweb-2018-01-21.sql
    ```
-   `trojstenweb-2018-01-21.sql` prípadne nahradíť názvom zohnatého dumpu.
-   [TENTO](https://people.ksp.sk/~sysel/web/sanitized-16-06-06.sql)
-   možno ešte funguje, inak sa treba popýtať niekoho, pretože sú v ňom
-   zvyčajne citlivé dáta. TODO: poriešiť tento problém.
+   `trojstenweb-2018-01-21.sql` prípadne nahradíť názvom zohnatého dumpu. 
 6. `~/web $ docker-compose run web ./manage.py migrate`
 7. `~/web $ docker-compose run web ./manage.py createsuperuser`
 8. Vypneme (napr. s Ctrl+C) `docker-compose` a opäť ho spustíme -
