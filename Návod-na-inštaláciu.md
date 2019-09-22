@@ -19,7 +19,7 @@
    ```bash
    docker-compose up -d db
    # nájdeme id kontajnera cez "docker ps -a", bude mať napravo pri mene "web_db_1", id má tvar "0babdccdd907"
-   docker exec -it "ID_KONTAJNERA" pg_restore -h 172.18.0.2 --no-owner --clean -U trojsten -d trojsten < trojstenweb-2018-01-21.sql
+   docker exec -it "ID_KONTAJNERA" pg_restore -h 10.47.0.2 --no-owner --clean -U trojsten -d trojsten < trojstenweb-2018-01-21.sql
    ```
    Dá sa importnúť aj z vonku ak má človek nainštalovaný postgres:
    ```bash
