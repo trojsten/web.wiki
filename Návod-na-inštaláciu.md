@@ -26,6 +26,7 @@
    pg_restore -h 172.18.0.2 --no-owner --clean -U trojsten -d trojsten trojstenweb-2018-01-21.sql
    ```
    `trojstenweb-2018-01-21.sql` prípadne nahradíť názvom zohnatého dumpu. 
+5.5 `zabijeme ten prvý docker-compose`
 6. `~/web $ docker-compose run web ./manage.py migrate`
 7. `~/web $ docker-compose run web ./manage.py createsuperuser`
 8. Vypneme (napr. s Ctrl+C) `docker-compose` a opäť ho spustíme -
