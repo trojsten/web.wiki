@@ -7,6 +7,7 @@
   - Ak nechceme stále sudo-vať, tak po inštalácií pridať svojho usera do
     group-y `docker`
   - Ak vám to systém nespustí automaticky, treba spustiť docker service
+  - Ak ste na Windowse, tak si viete stiahnuť [Docker Toolbox](https://docs.docker.com/toolbox/toolbox_install_windows/) (funguje aj pre Home edition).
 - [docker-compose](https://docs.docker.com/compose/install/#install-compose)
 
 ## Inštalácia
@@ -28,11 +29,14 @@
    `trojstenweb-2018-01-21.sql` prípadne nahradíť názvom zohnatého dumpu. 
 5.5 `zabijeme ten prvý docker-compose`
 6. `~/web $ docker-compose run web ./manage.py migrate`
+    - Ak nefunguje, alternatíva je: `docker-compose run web python3 manage.py migrate`
 7. `~/web $ docker-compose run web ./manage.py createsuperuser`
 8. Vypneme (napr. s Ctrl+C) `docker-compose` a opäť ho spustíme -
    `~/web $ docker-compose up`.
 9. Profit! Odteraz pokiaľ chceme začať robiť na projekte, stačí spustiť
    `~/web $ docker-compose up`.
+10. Web potom nájdete spustený na adrese `http://localhost:8000/`
+    - na Windowse môže byť docker spustený na inej adrese -- zistiť sa to dá pomocou `docker-machine ip default `, napr. `http://192.168.99.100:8000/`
 
 ## Starý návod
 
