@@ -1,8 +1,9 @@
 # Account API
 
 ## Current account info
-Url: https://login.trojsten.sk/api/me
-Method: GET
+**Url**: https://login.trojsten.sk/api/me
+
+**Method**: GET
 
 ### Request format: 
 None
@@ -21,8 +22,9 @@ None
 
 ## External submit
 
-Url: https://www.ksp.sk/odovzdavanie/ajax/externy_submit/
-Method: POST
+**Url**: https://www.ksp.sk/odovzdavanie/ajax/externy_submit/
+
+**Method**: POST
 
 ### Request format:
 
@@ -34,9 +36,11 @@ Method: POST
 }
 ```
 
-token: string, must be registered in: https://www.ksp.sk/admin/old_submit/externalsubmittoken/add/
-user_id: int, the ID of the user in DB
-points: float
+_token_: string, must be registered in: https://www.ksp.sk/admin/old_submit/externalsubmittoken/add/
+
+_user_id_: int, the ID of the user in DB
+
+_points_: float
 
 ### Response format:
 None
