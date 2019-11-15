@@ -9,8 +9,6 @@ Workflow, ktorý by sme mali dodržovať pri vývoji: [[Workflow]]
 
 Oplatí sa prečítať si v [túto prezentáciu](http://slidedeck.io/accavdar/DjangoBestPractices)
 
-[[Manazovanie requirements]]
-
 Uzitocna vec ked chcet robit class based views: http://ccbv.co.uk/
 
 
