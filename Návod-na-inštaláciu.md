@@ -16,7 +16,7 @@
 2. `~/ $ cd web`
 3. `~/web $ docker-compose up`
 4. Otvorime druhu konzolu
-5. Zoženieme si dump databázy (spytame sa napr. na slacku) a restorneme pomocou
+5. Zoženieme si dump databázy (spytame sa napr. na slacku, alebo pozri nižšie návod ako postupovať bez dumpu) a restorneme pomocou
    ```bash
    docker-compose up -d db
    # nájdeme id kontajnera cez "docker ps -a", bude mať napravo pri mene "web_db_1", id má tvar "0babdccdd907"
@@ -27,16 +27,22 @@
    pg_restore -h 172.18.0.2 --no-owner --clean -U trojsten -d trojsten trojstenweb-2018-01-21.sql
    ```
    `trojstenweb-2018-01-21.sql` prípadne nahradíť názvom zohnatého dumpu. 
-5.5 `zabijeme ten prvý docker-compose`
-6. `~/web $ docker-compose run web ./manage.py migrate`
+6. `zabijeme ten prvý docker-compose`
+7. `~/web $ docker-compose run web ./manage.py migrate`
     - Ak nefunguje, alternatíva je: `docker-compose run web python3 manage.py migrate`
-7. `~/web $ docker-compose run web ./manage.py createsuperuser`
-8. Vypneme (napr. s Ctrl+C) `docker-compose` a opäť ho spustíme -
+8. `~/web $ docker-compose run web ./manage.py createsuperuser`
+9. Vypneme (napr. s Ctrl+C) `docker-compose` a opäť ho spustíme -
    `~/web $ docker-compose up`.
-9. Profit! Odteraz pokiaľ chceme začať robiť na projekte, stačí spustiť
+10. Profit! Odteraz pokiaľ chceme začať robiť na projekte, stačí spustiť
    `~/web $ docker-compose up`.
-10. Web potom nájdete spustený na adrese `http://localhost:8000/`
+11. Web potom nájdeme spustený na adrese `http://localhost:8000/`
     - na Windowse môže byť docker spustený na inej adrese -- zistiť sa to dá pomocou `docker-machine ip default `, napr. `http://192.168.99.100:8000/`
+
+## Rozbehanie bez dumpu:
+1. Vykonáme prvé 4 ktoky predošlého návodu.
+2. Namiesto piateho kroku vytvoríme databázu pomocou `docker exec -i "ID__WEB_KONTAJNERA" ./manage.py migrate`
+3. Inicializujeme databázu pomocou `docker exec -i "ID__WEB_KONTAJNERA" ./manage.py loaddata trojsten/fixtures/*.json`
+4. Pokračujeme od kroku 8 v predošlom návode.
 
 ## Starý návod
 
