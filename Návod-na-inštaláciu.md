@@ -9,6 +9,7 @@
   - Ak mám Windows Home alebo z nejakého dôvodu nechcem Docker for Windows, môžem skúsiť [Docker Toolbox](https://docs.docker.com/toolbox/toolbox_install_windows/) ale nemusí mi všetko fungovať.
   - Na linuxe sa chcem pridať do group `docker` aby som nemusel používať sudo.
   - Ak sa docker nezapne sám, skúsim ho zapnúť manuálne, ak netuším ako, reštartujem svoj počítač.
+  - Ak mám príliš starý Docker, nemusí fungovať, chcem aspoň verziu 19.03
 - docker-compose
   - https://docs.docker.com/compose/install/#install-compose
   - Niekedy je aj v repozitároch, niekedy verzia z repozitárov funguje a manuálne stiahnutá nie, niekedy opačne, väčšinou fungujú obe.. 
