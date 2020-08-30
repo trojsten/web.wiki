@@ -26,3 +26,7 @@
    ```bash
    npm run watch   
    ```
+
+## Zmeny v Bootstrape
+Pokial treba urobit zmeny v bootstrape samotnom, alebo zgenerovat bootstrap s novou temou, treba to urobit v zvlast repo:
+https://github.com/trojsten/bootstrap/tree/trojsten
